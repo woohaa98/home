@@ -501,6 +501,22 @@
   .pillar-text h5 { font-size: 0.9rem; font-weight: 500; margin-bottom: 3px; }
   .pillar-text p { font-size: 0.83rem; color: var(--text-mid); }
 
+  .fivd { margin: 30px 0 6px; padding-top: 26px; border-top: 1px solid rgba(196,113,74,0.18); }
+  .fivd-h { font-family: 'Lora', serif; font-weight: 500; font-size: 1.12rem; color: var(--text-dark); margin-bottom: 10px; }
+  .fivd-fig { margin: 4px auto 14px; max-width: 440px; }
+  .fivd-svg { width: 100%; height: auto; display: block; }
+  .fivd-list { list-style: none; margin: 0 0 22px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
+  .fivd-list li { display: flex; flex-direction: column; gap: 1px; background: rgba(255,255,255,0.7); border-left: 3px solid var(--ink); border-radius: 10px; padding: 9px 14px; }
+  .fivd-list li:last-child { grid-column: 1 / -1; }
+  .fivd-list b { color: var(--ink); font-weight: 600; font-size: 0.92rem; letter-spacing: 0.02em; }
+  .fivd-list span { font-size: 0.86rem; color: var(--text-mid); line-height: 1.5; }
+  .fivd-quote { font-family: 'Lora', serif; font-style: italic; font-size: 1.08rem; line-height: 1.65; color: var(--slate); margin: 0 0 12px; padding: 4px 0 4px 18px; border-left: 3px solid var(--terracotta-light); }
+  .fivd-more { margin-bottom: 0 !important; }
+  .fivd-more a { color: #A4532F; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(164,83,47,0.35); }
+  .fivd-more a:hover { text-decoration-color: currentColor; }
+  .approach-box .fivd-ethics { margin: 24px 0 0; font-size: 0.9rem; }
+  @media (max-width: 600px) { .approach-box { padding: 30px 20px; } .fivd-fig { margin-left: -6px; margin-right: -6px; } .fivd-list { grid-template-columns: 1fr; } .fivd-list li:last-child { grid-column: auto; } .fivd-quote { font-size: 1rem; } }
+
   /* ---- PM WORK ---- */
 
   .pm-header { margin-bottom: 56px; }
@@ -1348,29 +1364,33 @@
     </div>
     <div class="approach-box reveal">
       <div class="section-label">My Approach</div>
-      <h3>Integrative. Relational.<br>Somatic-Informed.</h3>
-      <p>My approach is <strong>integrative, relational, and person-centered</strong>. I believe real change grows in a relationship where you feel safe, seen, and free to be yourself. I draw on <strong>ACT, Gestalt, CBT, and mindfulness</strong>, along with somatic-informed practices, and use the <strong>Gottman Method</strong> with couples. Together we slow down, notice what's really going on, and reconnect with what matters to you.</p>
-      <p>I'm particularly drawn to the intersection of inner life and outer pressure: how performance-driven cultures can quietly erode a person's sense of self, and how counseling can be a space to reclaim it. My 20 years in tech means I speak your language, and my commitment to <strong>Ethical Innovation in Counseling</strong> means I'm thoughtful about how AI can extend, never replace, the human relationship at the center of care.</p>
+      <h3>Relational. Person-Centered.<br>Integrative.</h3>
+      <p>I believe meaningful change grows in a relationship where you feel <strong>safe, seen, and free to be yourself</strong>. That relationship is the foundation of our work. From there, my approach is integrative: I draw on <strong>ACT, Gestalt, CBT, mindfulness, and existential and attachment-based therapy</strong>, along with somatic-informed practices and the <strong>Gottman Method</strong> with couples, so our work can follow your needs, your goals, and your readiness rather than a fixed script.</p>
+
+      <div class="fivd">
+        <h4 class="fivd-h">A shared roadmap: the Five Dimensions of Therapeutic Change</h4>
+        <p>Over time, I've come to see healing as five connected dimensions. They aren't stages to complete in order or a standardized treatment protocol. They're a map we can look at together, to notice where you are, what feels most alive right now, and what might help next. Growth in one often makes room for the others.</p>
+        <figure class="fivd-fig">
+          <svg class="fivd-svg" viewBox="0 0 520 540" role="img" aria-labelledby="fivd-t fivd-d"><title id="fivd-t">Five Dimensions of Therapeutic Change</title><desc id="fivd-d">Five connected circles, Regulate, Understand, Reconnect, Reorient and Integrate, arranged in a ring around Psychological Flexibility and Self-Trust at the center. The whole ring rests inside a larger circle labeled the therapeutic relationship, our foundation.</desc><defs><radialGradient id="fivd-hold" cx="50%" cy="50%" r="50%"><stop offset="70%" stop-color="#FDFAF6"/><stop offset="100%" stop-color="#F3E6DB"/></radialGradient><path id="fivd-arc" d="M 40 260 A 220 220 0 0 0 480 260"/></defs><circle cx="260" cy="260" r="246" fill="url(#fivd-hold)" stroke="#E8A882" stroke-width="1.5"/><circle cx="260" cy="260" r="232" fill="none" stroke="#E8A882" stroke-opacity=".45" stroke-width="1" stroke-dasharray="2 6" stroke-linecap="round"/><text font-family="DM Sans, sans-serif" font-size="13" font-weight="600" letter-spacing="3" fill="#A4532F"><textPath href="#fivd-arc" startOffset="50%" text-anchor="middle">THE THERAPEUTIC RELATIONSHIP · OUR FOUNDATION</textPath></text><circle cx="260" cy="260" r="150" fill="none" stroke="#D9CBBE" stroke-width="1.5"/><line x1="260.0" y1="110.0" x2="348.2" y2="381.4" stroke="#E3D7CB" stroke-width="1.2" stroke-dasharray="2 6" stroke-linecap="round"/><line x1="260.0" y1="110.0" x2="171.8" y2="381.4" stroke="#E3D7CB" stroke-width="1.2" stroke-dasharray="2 6" stroke-linecap="round"/><line x1="402.7" y1="213.6" x2="171.8" y2="381.4" stroke="#E3D7CB" stroke-width="1.2" stroke-dasharray="2 6" stroke-linecap="round"/><line x1="402.7" y1="213.6" x2="117.3" y2="213.6" stroke="#E3D7CB" stroke-width="1.2" stroke-dasharray="2 6" stroke-linecap="round"/><line x1="348.2" y1="381.4" x2="117.3" y2="213.6" stroke="#E3D7CB" stroke-width="1.2" stroke-dasharray="2 6" stroke-linecap="round"/><line x1="260" y1="260" x2="260.0" y2="110.0" stroke="#D9CBBE" stroke-width="1.5"/><line x1="260" y1="260" x2="402.7" y2="213.6" stroke="#D9CBBE" stroke-width="1.5"/><line x1="260" y1="260" x2="348.2" y2="381.4" stroke="#D9CBBE" stroke-width="1.5"/><line x1="260" y1="260" x2="171.8" y2="381.4" stroke="#D9CBBE" stroke-width="1.5"/><line x1="260" y1="260" x2="117.3" y2="213.6" stroke="#D9CBBE" stroke-width="1.5"/><circle cx="260" cy="260" r="78" fill="#3D4A5C"/><circle cx="260" cy="260" r="86" fill="none" stroke="#3D4A5C" stroke-opacity=".12" stroke-width="8"/><text font-family="Lora, serif" text-anchor="middle" fill="#fff" font-size="17"><tspan x="260" y="246">Psychological</tspan><tspan x="260" y="267">Flexibility</tspan></text><text font-family="DM Sans, sans-serif" text-anchor="middle" fill="#F3D3BF" font-size="14" x="260" y="291">&amp; Self-Trust</text><g class="fivd-node" data-n="regulate"><circle cx="260.0" cy="110.0" r="58" fill="#E6F0E9" stroke="#4E7A5E" stroke-width="2"/><text x="260.0" y="116.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="17" font-weight="600" fill="#4E7A5E">Regulate</text></g><g class="fivd-node" data-n="understand"><circle cx="402.7" cy="213.6" r="58" fill="#E7EAEF" stroke="#3D4A5C" stroke-width="2"/><text x="402.7" y="219.6" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="17" font-weight="600" fill="#3D4A5C">Understand</text></g><g class="fivd-node" data-n="reconnect"><circle cx="348.2" cy="381.4" r="58" fill="#F7E6DC" stroke="#A4532F" stroke-width="2"/><text x="348.2" y="387.4" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="17" font-weight="600" fill="#A4532F">Reconnect</text></g><g class="fivd-node" data-n="reorient"><circle cx="171.8" cy="381.4" r="58" fill="#F5EBD3" stroke="#86661C" stroke-width="2"/><text x="171.8" y="387.4" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="17" font-weight="600" fill="#86661C">Reorient</text></g><g class="fivd-node" data-n="integrate"><circle cx="117.3" cy="213.6" r="58" fill="#EDE7F4" stroke="#6D5790" stroke-width="2"/><text x="117.3" y="219.6" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="17" font-weight="600" fill="#6D5790">Integrate</text></g></svg>
+        </figure>
+        <ul class="fivd-list"><li style="--ink:#4E7A5E;--wash:#E6F0E9"><b>Regulate</b><span>Feel safer within yourself.</span></li><li style="--ink:#3D4A5C;--wash:#E7EAEF"><b>Understand</b><span>Make sense of your patterns with compassion.</span></li><li style="--ink:#A4532F;--wash:#F7E6DC"><b>Reconnect</b><span>Restore connection with yourself and others.</span></li><li style="--ink:#86661C;--wash:#F5EBD3"><b>Reorient</b><span>Rediscover your values, meaning, and direction.</span></li><li style="--ink:#6D5790;--wash:#EDE7F4"><b>Integrate</b><span>Develop lasting self-trust and resilience.</span></li></ul>
+        <blockquote class="fivd-quote">Therapy is a process of learning to feel safely, understand compassionately, connect authentically, live intentionally, and trust yourself through life's challenges.</blockquote>
+        <p class="fivd-more"><a href="https://beyondtheroomtherapy.com/resources/five-dimensions.html" target="_blank" rel="noopener">Explore the five dimensions in depth on Beyond the Room ↗</a></p>
+      </div>
+
       <div class="approach-pillars">
         <div class="pillar">
-          <div class="pillar-icon">✍️</div>
+          <div class="pillar-icon">🔍</div>
           <div class="pillar-text">
-            <h5>You are the author</h5>
-            <p>We look at the stories shaping your life and ask which ones you actually chose, and which ones you want to keep.</p>
+            <h5>Meaning, not just symptom relief</h5>
+            <p>We explore what your anxiety, burnout, or restlessness is revealing about your deeper needs and values, and which stories you actually want to keep living by.</p>
           </div>
         </div>
         <div class="pillar">
           <div class="pillar-icon">🧭</div>
           <div class="pillar-text">
             <h5>Inner agency over performance</h5>
-            <p>I help you distinguish between what you truly value and what you've internalized from high-pressure environments, so you can act from the inside out.</p>
-          </div>
-        </div>
-        <div class="pillar">
-          <div class="pillar-icon">🔍</div>
-          <div class="pillar-text">
-            <h5>Meaning, not just symptom relief</h5>
-            <p>We explore what your anxiety, burnout, or restlessness is revealing about your deeper needs, values, and sense of purpose.</p>
+            <p>After 20 years in tech, I know how performance-driven cultures can quietly erode a person's sense of self. Together we separate what you truly value from what you've absorbed, so you can act from the inside out.</p>
           </div>
         </div>
         <div class="pillar">
@@ -1381,6 +1401,7 @@
           </div>
         </div>
       </div>
+      <p class="fivd-ethics">I'm also committed to <strong>Ethical Innovation in Counseling</strong>: using technology thoughtfully to extend, never replace, the human relationship at the heart of care.</p>
       <div class="booking-box">
         <p><strong>Now seeing clients at Self Space Seattle.</strong> Kirkland office and virtual sessions · $90 per 50-minute session, individual or couples.</p>
         <div class="booking-actions">
